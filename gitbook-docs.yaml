@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: ALLSEER 구축 및 운영 매뉴얼
+  structure:
+    - type: space
+      key: space-allseer-manual
+      title: ALLSEER 매뉴얼
+      path: manual
+      default: true
+      content:
+        directory: ./
